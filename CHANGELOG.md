@@ -1,4 +1,4 @@
-_Created: 31-07-2026 · Last updated: 05-09-2026_
+_Created: 31-07-2026 · Last updated: 30-11-2026_
 
 # Changelog
 
@@ -7,7 +7,9 @@ All notable changes to **buhler-sanskrit-book** are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
+<!-- entries land in changelog_queue/ -- appended via tools/changelog_queue_consume.py, consumed by cut_release.py at release-cut (H3355); direct bullets here are hook-blocked -->
 
+## [0.1.3] - 2026-11-30
 ### Added
 
 - **Nightly bug hunt 22-11-2026** (GLM 5.3 Flash `glm-5.3-flash`, 22-11-2026).
